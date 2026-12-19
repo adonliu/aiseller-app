@@ -1,0 +1,101 @@
+AISeller Desktop 非商业使用许可协议 1.0
+AISeller Desktop Noncommercial License 1.0
+
+Copyright (c) 2026 AISeller Contributors
+
+简体中文
+
+1. 适用范围
+
+本协议适用于随本协议提供、且权利人有权按本协议许可的 AISeller Desktop
+代码和文档（下称“本软件”）。第三方组件各自适用其原有许可。本协议不改变
+你依据其他许可已取得的权利，包括此前按 MIT 许可提供的版本所授予的权利。
+
+2. 非商业许可
+
+遵守本协议时，你可以在全球范围内免费查看、复制、运行、修改和分发本软件
+及其修改版，但仅限非商业目的。个人学习、非商业研究、非商业项目的推广及
+为本项目修复问题均可适用本条。
+
+分发源码或可执行文件时，请保留版权声明、本协议全文及适用的第三方声明，
+标明你的修改，并告知接收者本软件仍受本协议约束。你不能替权利人授予本软件
+的商业使用权。
+
+3. 商业使用须事先取得书面授权
+
+如果使用本软件或其修改版的目的是直接或间接获得商业利益或报酬，你必须
+事先取得本项目权利人通过项目维护者 GitHub @adonliu 明确出具的书面商业授权。
+这包括以下用途，即使不单独向用户收取软件费用也适用。
+
+- 用于企业内部经营，或推广自己或他人的商业产品、店铺或服务。
+- 代客户运营、提供有偿服务，或将本软件用于商业项目交付。
+- 销售、出租、捆绑、集成或托管本软件，作为商业产品、平台或服务的一部分。
+
+商业授权的使用主体、用途和期限以书面授权为准。如需申请，请通过
+https://github.com/adonliu 联系维护者。公开可见、下载、注册、登录、发出
+申请或未收到回复，均不构成商业授权。
+
+4. 其他权利和责任
+
+本协议不授予商标权、平台账号或在线服务访问权。法律赋予且不得通过协议
+排除的权利不受影响。违反本协议时，本协议授予你的权限自动终止。
+
+在适用法律允许的最大范围内，本软件按现状提供，权利人和贡献者不作任何
+明示或默示保证，包括适销性、特定用途适用性和不侵权保证，亦不对因本软件
+或其使用产生的任何索赔、损害或其他责任承担责任。
+
+English
+
+1. Scope
+
+This license covers the AISeller Desktop code and documentation supplied with
+it that the rights holders have authority to license on these terms (the
+“Software”). Third-party components retain their own licenses. This license
+does not change rights you already hold under other licenses, including rights
+granted for earlier versions distributed under the MIT License.
+
+2. Noncommercial permission
+
+Subject to these terms, you may view, copy, run, modify and distribute the
+Software and modified versions worldwide, free of charge, for noncommercial
+purposes only. Examples include personal study, noncommercial research,
+promoting a noncommercial project and contributing fixes to this project.
+
+When distributing source or binaries, retain the copyright notice, the full
+text of this license and applicable third-party notices. Identify your changes
+and inform recipients that the Software remains subject to this license.
+You cannot grant commercial rights to the Software on behalf of its rights
+holders.
+
+3. Prior written authorization for commercial use
+
+If you use the Software or a modified version to obtain a direct or indirect
+commercial benefit or compensation, you must first obtain express written
+commercial authorization from the project rights holders through the project
+maintainer, GitHub @adonliu. The following uses are covered even if you do
+not charge users separately for the Software.
+
+- Running internal business operations or promoting your own or someone
+  else's commercial products, stores or services.
+- Managing campaigns for clients, offering paid services or using the Software
+  in commercial project delivery.
+- Selling, renting, bundling, integrating or hosting the Software as part of
+  a commercial product, platform or service.
+
+The written authorization determines who may use the Software, for what
+purposes and for how long. Contact the maintainer at https://github.com/adonliu
+to apply. Public access, downloading, registration, signing in, a request or
+a lack of response does not confer commercial authorization.
+
+4. Other rights and liability
+
+This license grants no trademark rights, platform accounts or access to
+hosted services. It does not limit rights that applicable law prevents the
+parties from excluding. Your permissions under this license terminate
+automatically if you violate its terms.
+
+To the maximum extent permitted by applicable law, the Software is provided
+as is, without express or implied warranties, including merchantability,
+fitness for a particular purpose and noninfringement. The rights holders and
+contributors are not liable for claims, damages or other liability arising
+from the Software or its use.
