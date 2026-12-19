@@ -1,0 +1,514 @@
+.modal.wide:has(> .campaignHead) {
+  width: 840px;
+  gap: 14px;
+  max-height: 92vh;
+  overflow: hidden;
+  padding: 21px 24px;
+}
+.campaignHead {
+  border-bottom: 1px solid #ecece8;
+  padding-bottom: 13px;
+  gap: 16px;
+  min-height: 32px;
+}
+.campaignHead small {
+  font-size: 12px;
+}
+.campaignHead select {
+  width: auto;
+  max-width: 56%;
+  font-size: 13px;
+}
+.modal .mission,
+.modal .growthBody {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  padding: 2px 3px;
+  margin: 0 -3px;
+}
+.missionSetup,
+.missionReview {
+  display: grid;
+  grid-template-columns: minmax(0, 1.07fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.missionForm,
+.missionTargets,
+.missionCopy,
+.growthBody,
+.missionReview .reviewVersion,
+.reviewLink,
+.metricSource > div,
+.missionDays,
+.noGrowth {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.missionSetup label,
+.missionCopy label {
+  gap: 7px;
+  line-height: 1.45;
+  min-width: 0;
+}
+.missionSetup textarea,
+.missionSetup select,
+.missionSetup input:not([type="checkbox"]),
+.missionCopy textarea {
+  padding: 9px 10px;
+  width: 100%;
+  min-width: 0;
+  line-height: 1.5;
+}
+.missionTimes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.missionTargets {
+  border-left: 1px solid #eaeae7;
+  padding-left: 22px;
+  gap: 9px;
+  height: 100%;
+  min-height: 0;
+}
+.missionTargets h3,
+.growthBody h3,
+.missionReview h3 {
+  font-size: 15px;
+}
+.missionTargets .missionAccount,
+.missingTarget,
+.metricSource,
+.growthEntry {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.missionTargets .missionAccount,
+.missingTarget {
+  border: 1px solid #e9e9e5;
+  border-radius: 11px;
+  padding: 10px 12px;
+}
+.missionAccount.picked {
+  background: #fffbed;
+  border-color: #f2de99;
+}
+.missionTargets .missionAccount span,
+.missingTarget > div,
+.metricSource > div,
+.growthEntry details {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.mission :is(.outline, .sub),
+.growthBody button,
+.missionFoot button,
+.campaignHead .productLabel {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 6px;
+  white-space: nowrap;
+}
+.missionAccount input,
+.missionForm input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex: none;
+}
+.mission :is(.outline, .sub),
+.growthBody :is(.outline, .sub) {
+  padding: 6px 9px;
+  font-size: 12px;
+  min-height: 27px;
+}
+.mission small,
+.growthBody small {
+  display: block;
+  line-height: 1.55;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.missionAccount small,
+.missingTarget small {
+  margin-top: 2px;
+}
+.missionAccount b,
+.missingTarget b,
+.copymode b,
+.growthBody b {
+  font-size: 13px;
+}
+.accountPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.accountPills small {
+  width: 100%;
+}
+.copymode,
+.metricSource {
+  background: #f7f7f5;
+  border-radius: 12px;
+  padding: 14px;
+}
+.copymode {
+  margin-top: auto;
+}
+.copymode p,
+.insight p,
+.growthEntry p {
+  margin: 4px 0;
+  line-height: 1.6;
+}
+.missionFoot {
+  border-top: 1px solid #ecece8;
+  padding-top: 14px;
+}
+.missionFoot .dark,
+.growthBody .dark {
+  gap: 7px;
+  display: flex;
+  align-items: center;
+}
+.missionReview {
+  grid-template-columns: 178px minmax(0, 1fr);
+  align-items: stretch;
+  min-height: 0;
+  gap: 20px;
+  height: min(49vh, 494px);
+}
+.missionDays,
+.missionCopy {
+  overflow: auto;
+  min-height: 0;
+  gap: 8px;
+  padding: 1px 6px 2px 2px;
+}
+.missionDays button {
+  display: grid;
+  gap: 3px;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f7f7f5;
+  line-height: 1.5;
+  flex: none;
+}
+.missionDays button span {
+  font-size: 12px;
+  color: #74746e;
+}
+.missionDays button.chosen {
+  background: #fff7d9;
+  box-shadow: inset 0 0 0 1px #ffda65;
+}
+.missionCopy {
+  gap: 16px;
+}
+.missionCopy .reviewVersion,
+.reviewLink {
+  gap: 6px;
+}
+.missionCopy textarea {
+  resize: vertical;
+  min-height: 86px;
+}
+.missionCopy details,
+.growthEntry details {
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  user-select: text;
+  overflow-wrap: anywhere;
+}
+.missionCopy summary,
+.growthEntry summary {
+  cursor: pointer;
+  user-select: none;
+}
+.missionCopy summary {
+  color: #73736d;
+  font-size: 12px;
+}
+.growthNumbers,
+.metricTable > div {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+.growthNumbers > div {
+  display: grid;
+  gap: 4px;
+  background: #f7f7f5;
+  border-radius: 11px;
+  padding: 13px 14px;
+  overflow-wrap: anywhere;
+}
+.growthNumbers > div:first-child {
+  background: #fff6ce;
+}
+.growthNumbers strong {
+  font-size: 21px;
+  font-weight: 600;
+}
+.metricTable > div {
+  grid-template-columns: 1.6fr repeat(4, 1fr) 1.25fr;
+  padding: 10px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #efefeb;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.metricTable > div > *:first-child {
+  text-align: left;
+}
+.metricTable > div:first-child {
+  color: #72746d;
+}
+.insight {
+  background: #f2f8f4;
+  border-radius: 12px;
+  color: #215043;
+  padding: 12px 16px;
+  overflow-wrap: anywhere;
+}
+.insight p {
+  color: #42665a;
+  margin-bottom: 0;
+}
+.growthEntry {
+  padding: 10px 0;
+  border-bottom: 1px solid #efefeb;
+  align-items: baseline;
+}
+.growthEntry > small {
+  max-width: 33%;
+}
+.growthEntries {
+  max-height: 205px;
+  overflow: auto;
+  min-height: 0;
+  flex: none;
+}
+.growthBody > * {
+  flex-shrink: 0;
+}
+.metricSource > div {
+  gap: 4px;
+}
+.noGrowth {
+  align-items: center;
+  padding: 32px 14px;
+  text-align: center;
+}
+.missionForm .under,
+.copymode .under {
+  font-size: 12px;
+}
+@media (max-height: 755px) {
+  .modal.wide:has(> .campaignHead) {
+    gap: 10px;
+    padding: 14px 22px;
+  }
+  .missionSetup {
+    gap: 16px;
+  }
+  .missionForm {
+    gap: 10px;
+  }
+  .missionTargets {
+    padding-left: 15px;
+  }
+  .campaignHead {
+    padding-bottom: 9px;
+  }
+  .missionFoot {
+    padding-top: 10px;
+  }
+}
+@media (max-width: 740px) {
+  .missionSetup {
+    display: flex;
+    flex-direction: column;
+  }
+  .missionForm,
+  .missionTargets {
+    width: 100%;
+    height: auto;
+  }
+  .missionTargets {
+    padding: 0;
+    border: none;
+  }
+  .missionFoot,
+  .campaignHead {
+    flex-wrap: wrap;
+  }
+  .missionReview {
+    grid-template-columns: 115px minmax(0, 1fr);
+  }
+  .growthNumbers > div {
+    padding: 8px;
+  }
+}
+.modal.wide:has(> .singleChannel) {
+  width: 580px;
+  gap: 12px;
+}
+.modal .onboard-body.singleChannel {
+  grid-template-columns: minmax(0, 1fr);
+}
+.singleChannel > .onboard-list,
+.singleChannel > .onboard-detail > .between:first-child {
+  display: none;
+}
+.singleChannel .onboard-detail {
+  max-height: min(580px, calc(90vh - 122px));
+  padding: 0;
+  border: none;
+  border-radius: 0;
+}
+.singleChannel .onboardFields {
+  padding-right: 5px;
+}
+.singleChannel .onboardActions label.row {
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.singleChannel .onboardActions input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  margin: 0;
+}
+.singleChannel .onboardFields button.under {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.channelPanel .channelHeading .preferredLogin {
+  background: #fff8da;
+  border-color: #f5e29e;
+  padding: 5px 11px;
+  font-size: 12px;
+  min-height: 28px;
+}
+.goalField {
+  display: grid;
+  gap: 7px;
+}
+.goalField .between b {
+  font-size: 13px;
+}
+.marketSearch input {
+  flex: 1;
+}
+.marketSearch button {
+  flex: none;
+  gap: 6px;
+}
+.marketResults .insight {
+  white-space: pre-wrap;
+}
+.marketHit {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  text-align: left;
+  padding: 13px 0;
+  width: 100%;
+  border-bottom: 1px solid #ecece8;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.marketHit:hover span {
+  color: #16704f;
+}
+.marketHit small {
+  font-weight: 400;
+}
+.modal .creativeGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 23px;
+}
+.creativeGrid label {
+  gap: 6px;
+}
+.creativeGrid fieldset {
+  gap: 12px;
+}
+.assetCanvas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eeefed;
+  border-radius: 14px;
+  padding: 14px;
+  min-height: 330px;
+}
+.assetCanvas canvas {
+  max-height: 53vh;
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px #17182012;
+}
+.receipt small {
+  display: block;
+  line-height: 1.6;
+}
+
+.growthBody .marketHit {
+  display: grid;
+  white-space: normal;
+  justify-content: stretch;
+  align-items: start;
+}
+.goalField textarea {
+  width: 100%;
+}
+.missionDays.compactDays {
+  gap: 4px;
+}
+.missionDays.compactDays button {
+  padding: 7px 12px;
+  line-height: 1.35;
+  gap: 1px;
+}
+.missionReview .reviewVersion label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.missionCopy .reviewLink > small {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+.missionCopy .reviewLink > small.err {
+  white-space: normal;
+}
+@media (max-height: 755px) {
+  .missionCopy textarea {
+    min-height: 66px;
+  }
+  .missionCopy {
+    gap: 10px;
+  }
+  .missionDays.compactDays button {
+    padding: 5px 11px;
+  }
+}

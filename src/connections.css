@@ -1,0 +1,184 @@
+.aiSettings {
+  gap: 18px;
+}
+.aiSettings .tabs button {
+  gap: 6px;
+  padding-block: 9px;
+}
+.aiSettings .aiForm,
+.aiSettings .mcpAccess {
+  gap: 14px;
+}
+.aiSettings :is(summary, small) {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.aiSettings summary {
+  color: #62645f;
+}
+.aiSettings summary:hover {
+  color: #191a17;
+}
+.aiForm details label,
+.mcpClient .aiForm {
+  margin-top: 12px;
+}
+.aiKey,
+.mcpStep > div {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.aiKey input {
+  font-size: 13px;
+}
+.aiKey .sub {
+  justify-self: start;
+}
+.mcpClient,
+.aiCurrent {
+  border-top: 1px solid var(--line);
+  padding-top: 13px;
+}
+.aiCurrent button,
+.mcpGrant button {
+  flex: none;
+}
+.mcpAccess h3 {
+  margin-bottom: 6px;
+}
+.mcpGrant {
+  background: #f8f8f6;
+  border-radius: 12px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: space-between;
+}
+.mcpGrant > div {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.mcpGrant .productLabel {
+  min-width: 0;
+}
+.mcpStep {
+  display: grid;
+  grid-template-columns: 23px 1fr;
+  align-items: baseline;
+  gap: 10px;
+}
+.mcpStep > span {
+  text-align: center;
+  font-size: 12px;
+  line-height: 23px;
+  border-radius: 50%;
+  background: #f2f2ee;
+  font-weight: 600;
+}
+.aiSettings .mcpExample {
+  color: #373832;
+  background: #fffae6;
+  border-radius: 8px;
+  padding: 8px 12px;
+  user-select: text;
+}
+.mcpStep button svg.lucide {
+  height: 15px;
+  width: 15px;
+}
+.headerAction.mcpActive {
+  color: #16704f;
+  background: #eaf6ef;
+}
+.modal:has(> .aiSettings) {
+  width: 576px;
+}
+.aiSettings .tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+.aiSettings .tabs button {
+  display: grid;
+  grid-template-columns: 16px max-content;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  line-height: 20px;
+  padding: 9px 6px;
+}
+.aiSettings .tabs button svg {
+  width: 16px;
+  height: 16px;
+}
+.aiSettings button:is(.sub, .dark, .outline) {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 7px;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+.aiSettings button svg.lucide {
+  flex: none;
+  position: static;
+  display: block;
+  margin: 0;
+}
+.aiSettings .mcpGrant > div {
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+}
+.aiSettings .mcpGrant .productLabel {
+  max-width: 100%;
+  gap: 10px;
+}
+.aiSettings .mcpGrant .productLabel b {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.aiSettings .mcpStep {
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 12px;
+}
+.aiSettings .mcpStep > span {
+  line-height: 24px;
+  height: 24px;
+}
+.aiSettings .mcpStep .row,
+.aiSettings .between,
+.aiSettings .end {
+  flex-wrap: wrap;
+}
+.aiSettings :is(.cliBox, label, .aiKey, input, select) {
+  min-width: 0;
+  max-width: 100%;
+}
+.aiSettings .cliBox {
+  grid-template-columns: minmax(0, 1fr);
+}
+.aiSettings .cliBox .between small,
+.aiSettings .aiCurrent small {
+  flex: 1 1 150px;
+}
+.aiSettings .cliBox .icon {
+  flex: none;
+}
+.aiSettings .mcpGrant .productLabel small {
+  flex: none;
+}
+@media (max-height: 760px) {
+  .modal:has(> .aiSettings) {
+    gap: 12px;
+    padding-block: 16px;
+  }
+  .aiSettings,
+  .aiSettings .mcpAccess,
+  .aiSettings .aiForm {
+    gap: 11px;
+  }
+}

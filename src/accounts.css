@@ -1,0 +1,230 @@
+.modal:has(> .directSettings) {
+  padding: 20px 24px 24px;
+  gap: 9px;
+}
+.publish .routeBar > .row {
+  flex: none;
+}
+.publish .routeBar.between select {
+  flex: none;
+  width: 142px;
+  max-width: 100%;
+  padding-right: 18px;
+}
+.publish.directSettings .routeBar {
+  margin-bottom: 17px;
+}
+.directSettings .accountLayout {
+  display: grid;
+  grid-template-columns: minmax(365px, 0.98fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 22px;
+}
+.channelPicker .platformTitle {
+  justify-content: space-between;
+  min-height: 24px;
+  margin: 0 0 10px;
+}
+.channelPicker .platformTitle small {
+  font-size: 12px;
+}
+.channelPicker .platformGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  gap: 7px;
+}
+.channelPicker .platformGrid .outline {
+  gap: 9px;
+  height: clamp(48px, 6.55vh, 56px);
+  padding: 6px 10px;
+  border-radius: 10px;
+  line-height: 1.2;
+}
+.channelPicker .platformGrid .outline span {
+  width: 27px;
+  height: 27px;
+  border-radius: 8px;
+}
+.channelPicker .platformGrid .outline small {
+  margin-top: 2px;
+}
+.channelPicker .platformGrid .outline > div {
+  min-width: 0;
+}
+.channelPicker .platformGrid .outline strong {
+  flex: none;
+  padding: 3px 6px;
+}
+.channelPicker .platformGrid .outline b {
+  display: block;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.directSettings .card.channelPanel {
+  padding: 20px;
+  min-width: 0;
+  gap: 14px;
+  border-radius: 15px;
+  box-shadow: none;
+}
+.channelPanel .channelHeading {
+  min-width: 0;
+}
+.channelHeading h3 {
+  overflow-wrap: anywhere;
+  font-size: 16px;
+}
+.channelPanel label {
+  gap: 6px;
+}
+.channelPanel .channelDefault {
+  color: #53554e;
+}
+.channelPanel .channelFoot {
+  margin-top: auto;
+  display: grid;
+  gap: 12px;
+}
+.channelPanel .channelFoot small {
+  font-size: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.channelPanel .channelSaved {
+  overflow-y: auto;
+  max-height: clamp(218px, 42vh, 365px);
+  min-height: 0;
+  padding: 3px 4px;
+  margin: 0 -4px;
+  scrollbar-gutter: stable;
+}
+.savedIdentity {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.savedIdentity + .savedIdentity {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.savedIdentity small {
+  line-height: 1.5;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.savedIdentity .savedActions {
+  flex-wrap: wrap;
+  margin-top: 4px;
+  gap: 12px;
+}
+.savedActions input {
+  margin: 0;
+  width: 15px;
+  height: 15px;
+}
+.directSettings .savedActions .defaultChoice {
+  font-size: 13px;
+}
+.directSettings .notice {
+  margin: 0 0 10px;
+  padding: 8px 12px;
+}
+@media (max-height: 755px) {
+  .modal:has(> .directSettings) {
+    padding: 16px 22px 20px;
+    gap: 5px;
+  }
+  .directSettings .card.channelPanel {
+    padding: 16px;
+    gap: 11px;
+  }
+  .publish.directSettings .routeBar {
+    margin-bottom: 12px;
+  }
+}
+@media (max-width: 910px) {
+  .directSettings .accountLayout {
+    gap: 14px;
+    grid-template-columns: minmax(292px, 0.95fr) minmax(0, 1fr);
+  }
+  .channelPicker .platformGrid .outline {
+    padding: 6px;
+    gap: 6px;
+  }
+  .channelPicker .platformGrid .outline span {
+    width: 23px;
+    height: 23px;
+  }
+  .channelPicker .platformTitle {
+    flex-wrap: wrap;
+  }
+  .directSettings .card.channelPanel {
+    padding: 13px;
+    gap: 10px;
+  }
+}
+@media (max-width: 770px) {
+  .directSettings .accountLayout {
+    display: flex;
+    flex-direction: column;
+  }
+  .channelPicker .platformGrid {
+    display: flex;
+    flex-wrap: wrap;
+    max-height: 143px;
+    overflow: auto;
+    padding: 2px;
+  }
+  .channelPicker .platformGrid .outline {
+    height: 32px;
+    font-size: 12px;
+  }
+  .channelPicker .platformGrid .outline small {
+    display: none;
+  }
+  .channelPicker .platformGrid .outline span {
+    width: 18px;
+    height: 18px;
+    border-radius: 5px;
+    font-size: 11px;
+  }
+  .publish .routeBar,
+  .publish .routeBar > .row {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+}
+@media (max-height: 655px) and (min-width: 771px) {
+  .modal:has(> .directSettings) {
+    padding: 12px 17px;
+    gap: 4px;
+  }
+  .publish.directSettings .routeBar {
+    margin-bottom: 9px;
+  }
+  .channelPicker .platformTitle {
+    min-height: 20px;
+    margin-bottom: 6px;
+  }
+  .channelPicker .platformGrid {
+    gap: 5px;
+  }
+  .channelPicker .platformGrid .outline {
+    height: 42px;
+    padding: 4px 6px;
+  }
+  .channelPicker .platformGrid .outline small {
+    margin-top: 1px;
+  }
+  .directSettings .card.channelPanel {
+    padding: 12px;
+    gap: 8px;
+  }
+  .directSettings .card.channelPanel input:not([type="checkbox"]) {
+    padding: 7px 10px;
+  }
+  .channelPanel .channelFoot {
+    gap: 8px;
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "aiseller-app",
+  "version": "0.8.0-nc.1",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ipaddr.js": "^2.5.0",
+    "lucide-react": "^1.94.0",
+    "parse5": "^7.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "A bilingual macOS client for AI-assisted international marketing, multi-account management and content distribution.",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "build": "vite build",
+    "start": "npm run build && electron .",
+    "test": "node --test tests/*.test.cjs",
+    "test:ui": "node tests/login.cjs && node tests/ui.cjs && node tests/quick-ui.cjs && node tests/account-ui.cjs && node tests/campaign-ui.cjs && node tests/language-ui.cjs"
+  }
+}

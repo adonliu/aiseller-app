@@ -1,0 +1,178 @@
+.quickLoading,
+.quickEmpty {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.quickLoading {
+  padding: 50px;
+  align-items: center;
+  color: #787970;
+}
+.quickEmpty .row button,
+.quickForm button {
+  white-space: nowrap;
+}
+.quickForm {
+  gap: 14px;
+}
+.quickForm details > label {
+  margin-top: 10px;
+}
+.quickForm details summary {
+  font-size: 13px;
+  color: #6c6e65;
+}
+.quickSource {
+  gap: 11px;
+  min-width: 0;
+}
+.quickSource div {
+  min-width: 0;
+  flex: 1;
+}
+.quickSource b,
+.quickSource small {
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.quickSource small {
+  margin-top: 4px;
+  font-size: 12px;
+}
+.quickFields label:first-child {
+  flex: 1;
+}
+.quickFields label:last-child {
+  width: 38%;
+}
+.quickSummary,
+.quickNotice {
+  padding: 12px 14px;
+  background: #f7f7f3;
+  border-radius: 11px;
+}
+.quickNotice {
+  background: #fff7d6;
+}
+.quickSummary b {
+  font-size: 13px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+.quickSummary p,
+.quickSummary details {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #6c6e65;
+}
+.quickSummary pre {
+  max-height: 135px;
+  overflow: auto;
+}
+.quickForm .dark {
+  min-height: 39px;
+}
+.quickPaper {
+  margin: 15px 0 12px;
+  border: 1px solid #e2e3dc;
+  border-radius: 17px;
+  background: white;
+  padding: 14px 20px 17px;
+  box-shadow: 0 3px 10px #34290905;
+}
+.quickTabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 0 -4px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #efefe9;
+}
+.quickTabs button {
+  border-radius: 8px;
+  font-size: 13px;
+  padding: 7px 12px;
+  color: #6e7068;
+}
+.quickTabs button:hover {
+  background: #f5f5f1;
+}
+.quickTabs button[aria-pressed="true"] {
+  color: #292715;
+  background: #fff1a8;
+  font-weight: 600;
+}
+.quickText {
+  line-height: 1.63;
+  font-size: 15px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 19px 2px 23px;
+  max-height: 34vh;
+  overflow: auto;
+}
+.quickActions {
+  gap: 15px;
+}
+.quickActions .sub,
+.quickBottom .sub,
+.phFields .sub {
+  gap: 5px;
+}
+.quickActions svg.lucide[width="24"],
+.quickBottom svg.lucide[width="24"],
+.phFields svg.lucide[width="24"] {
+  height: 15px;
+  width: 15px;
+}
+.quickBottom {
+  gap: 17px;
+  min-height: 32px;
+}
+.quickFoot {
+  display: block;
+  color: #8b8c84;
+  font-size: 12px;
+  margin-top: 6px;
+}
+.phFields {
+  margin: 17px 0;
+}
+.phFields .quickText {
+  margin: 5px 0 13px;
+  font-size: 14px;
+}
+.phFields small {
+  font-weight: 600;
+}
+.quickReply .replyTitle b {
+  max-width: 44%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.reuseAccounts > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  max-height: 112px;
+  overflow: auto;
+}
+.reuseAccounts .row {
+  background: #f7f7f3;
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: #52534c;
+  overflow-wrap: anywhere;
+}
+.reuseAccounts input {
+  margin: 0;
+}
+.reuseAccounts p {
+  margin-top: 6px;
+  font-size: 12px;
+}

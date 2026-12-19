@@ -1,0 +1,81 @@
+{
+  "youtube": { "name": "YouTube", "mode": "video", "badge": "视频" },
+  "x": { "name": "X", "mode": "both", "badge": "文字 · 视频", "limit": 280 },
+  "linkedin": {
+    "name": "LinkedIn",
+    "mode": "both",
+    "badge": "文字 · 视频",
+    "limit": 3000
+  },
+  "instagram": { "name": "Instagram", "mode": "video", "badge": "Reels" },
+  "facebook": {
+    "name": "Facebook",
+    "mode": "both",
+    "badge": "主页 · Reels",
+    "limit": 2000
+  },
+  "threads": {
+    "name": "Threads",
+    "mode": "url",
+    "badge": "文字 · 视频链接",
+    "limit": 500
+  },
+  "bluesky": {
+    "name": "Bluesky",
+    "mode": "both",
+    "badge": "文字 · 视频",
+    "limit": 300
+  },
+  "tiktok": { "name": "TikTok", "mode": "inbox", "badge": "上传待发布" },
+  "reddit": {
+    "name": "Reddit",
+    "mode": "text",
+    "badge": "社区文字帖",
+    "limit": 40000
+  },
+  "devto": {
+    "name": "DEV.to",
+    "mode": "text",
+    "badge": "文章",
+    "limit": 95000
+  },
+  "telegram": {
+    "name": "Telegram",
+    "mode": "both",
+    "badge": "文字 · 视频",
+    "limit": 4096
+  },
+  "discord": {
+    "name": "Discord",
+    "mode": "both",
+    "badge": "文字 · 视频",
+    "limit": 2000
+  },
+  "mastodon": {
+    "name": "Mastodon",
+    "mode": "both",
+    "badge": "文字 · 视频",
+    "limit": 500
+  },
+  "producthunt": {
+    "name": "Product Hunt",
+    "mode": "manual",
+    "badge": "官网提交",
+    "limit": 50000,
+    "compose": "https://www.producthunt.com/posts/new"
+  },
+  "hackernews": {
+    "name": "Hacker News",
+    "mode": "manual",
+    "badge": "官网提交",
+    "limit": 40000,
+    "compose": "https://news.ycombinator.com/submit"
+  },
+  "medium": {
+    "name": "Medium",
+    "mode": "manual",
+    "badge": "官网提交",
+    "limit": 100000,
+    "compose": "https://medium.com/new-story"
+  }
+}

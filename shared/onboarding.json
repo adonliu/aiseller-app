@@ -1,0 +1,98 @@
+{
+  "youtube": {
+    "signup": "https://accounts.google.com/signup",
+    "setup": "https://console.cloud.google.com/apis/credentials",
+    "auth": "browser",
+    "hint": "创建 YouTube 频道。首次授权需 Google Cloud 的桌面应用 OAuth JSON，后续账号可复用。"
+  },
+  "x": {
+    "signup": "https://x.com/i/flow/signup",
+    "setup": "https://console.x.com/",
+    "auth": "browser",
+    "hint": "有获准的 X 应用后，使用其 OAuth 2.0 公共客户端 ID 授权。"
+  },
+  "linkedin": {
+    "signup": "https://www.linkedin.com/signup",
+    "setup": "https://www.linkedin.com/developers/apps",
+    "auth": "browser",
+    "hint": "使用已启用 Native PKCE、OpenID Connect 和分享权限的 LinkedIn 应用。"
+  },
+  "instagram": {
+    "signup": "https://www.instagram.com/accounts/emailsignup/",
+    "setup": "https://developers.facebook.com/tools/explorer/",
+    "auth": "token",
+    "hint": "切换为专业账号并关联 Facebook 主页，再取得主页访问令牌。"
+  },
+  "facebook": {
+    "signup": "https://www.facebook.com/r.php",
+    "setup": "https://developers.facebook.com/tools/explorer/",
+    "auth": "token",
+    "hint": "创建或选择 Facebook 主页，取得可管理和发布主页内容的令牌。"
+  },
+  "threads": {
+    "signup": "https://www.threads.com/",
+    "setup": "https://developers.facebook.com/tools/explorer/",
+    "auth": "token",
+    "hint": "开通 Threads 后，在 Meta 的 Threads 应用取得用户访问令牌。"
+  },
+  "bluesky": {
+    "signup": "https://bsky.app/",
+    "setup": "https://bsky.app/settings/app-passwords",
+    "auth": "appPassword",
+    "hint": "在 Bluesky 创建账号后生成专用应用密码，可直接用注册邮箱登录连接。"
+  },
+  "tiktok": {
+    "signup": "https://www.tiktok.com/signup",
+    "setup": "https://developers.tiktok.com/apps/",
+    "auth": "browser",
+    "hint": "使用已获准 Login Kit 和 video.upload 的桌面应用 Client Key 与 Secret。"
+  },
+  "reddit": {
+    "signup": "https://www.reddit.com/register/",
+    "setup": "https://www.reddit.com/prefs/apps",
+    "auth": "browser",
+    "hint": "需获批的 Reddit installed app，授权后绑定允许推广的目标社区。"
+  },
+  "devto": {
+    "signup": "https://dev.to/enter",
+    "setup": "https://dev.to/settings/extensions",
+    "auth": "token",
+    "hint": "完成登录后，在 Extensions 创建 API Key。"
+  },
+  "telegram": {
+    "signup": "https://telegram.org/apps",
+    "setup": "https://t.me/BotFather",
+    "auth": "token",
+    "hint": "Telegram 需要手机号开通。创建频道、机器人，并授予机器人发布权限。"
+  },
+  "discord": {
+    "signup": "https://discord.com/register",
+    "setup": "https://discord.com/app",
+    "auth": "token",
+    "hint": "创建或选择服务器频道，在频道整合设置创建 Webhook。"
+  },
+  "mastodon": {
+    "signup": "https://mastodon.social/auth/sign_up",
+    "setup": "https://joinmastodon.org/servers",
+    "auth": "browser",
+    "hint": "选择允许注册的实例。AISeller 自动注册 OAuth 客户端，浏览器登录授权后即完成连接。"
+  },
+  "producthunt": {
+    "signup": "https://www.producthunt.com/",
+    "setup": "https://www.producthunt.com/",
+    "auth": "manual",
+    "hint": "在官网开通个人账号并核对登录身份，保存本机提交档案。"
+  },
+  "hackernews": {
+    "signup": "https://news.ycombinator.com/login",
+    "setup": "https://news.ycombinator.com/login",
+    "auth": "manual",
+    "hint": "在官网创建账号，按社区要求完成邮箱验证和提交。"
+  },
+  "medium": {
+    "signup": "https://medium.com/m/signin",
+    "setup": "https://medium.com/",
+    "auth": "manual",
+    "hint": "使用邮箱或支持的登录方式开通账号，保存本机提交档案。"
+  }
+}
